@@ -29,6 +29,7 @@ What a session gives the veteran:
 |---|---|
 | `ASSISTANT_INSTRUCTIONS.md` | The instructions you give the assistant. |
 | `GUIDES.md` | Reference detail the instructions point to: question order, the "which forms" questions, how to show "check what you were told", and the "what MyVSO can and can't do" answer. Load it with the other files. |
+| `CLAIM_PROCESS_AND_TIMELINE.md` | Start-to-finish walkthrough of a VA disability claim: intent to file, evidence, filing (including BDD), what happens after filing, exams, the decision, and review options. Load it with the other files. |
 | `VA_FACTS.md` | The VA and DoD facts the tool relies on, each with an official source link, a quote, and the date checked. |
 | `RATINGS.md` | Rating criteria for common conditions, quoted from 38 CFR Part 4 on eCFR, with link and date checked. Other conditions are looked up live. |
 | `FORMS.md` | Forms a veteran may need across this scope, each with edition date, online option, official URL, and quote, plus the "which forms do I need" decision table. |
@@ -40,7 +41,7 @@ What a session gives the veteran:
 | `check_forms.py` | Checks every row of `FORMS.md` the same way. |
 | `check_instructions.py` | Checks the instructions and `GUIDES.md` for the opening, tagline, all required parts, and banned wording. |
 | `check_public.py` | Scans the repo for personal information and non-official sources. |
-| `scripts/build_paste_in.py` | Builds the single paste-in text file (header, the instructions, then the four data files; maintainer script lines left out). Run `python3 scripts/build_paste_in.py [--force] [output path]`; it won't overwrite the default export without `--force`. |
+| `scripts/build_paste_in.py` | Builds the single paste-in text file (header, the instructions, then the five data files; maintainer script lines left out). Run `python3 scripts/build_paste_in.py [--force] [output path]`; it won't overwrite the default export without `--force`. |
 | `scripts/check_ecfr_updates.py` | Maintainer check: lists rules changed on eCFR after their date checked. |
 | `.github/workflows/ecfr-monthly.yml` | Runs that check monthly and opens an issue only if something changed. |
 | `test_profiles/` | Made-up veterans for checking how the assistant behaves. None are real people. |

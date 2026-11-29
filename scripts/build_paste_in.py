@@ -7,7 +7,7 @@ Usage:  python3 scripts/build_paste_in.py [--force] [output path]
         with a notice)
 
 The file is a one-paragraph header, then ASSISTANT_INSTRUCTIONS.md, then
-VA_FACTS.md, RATINGS.md, FORMS.md, and GUIDES.md, each after a
+VA_FACTS.md, RATINGS.md, FORMS.md, GUIDES.md, and CLAIM_PROCESS_AND_TIMELINE.md, each after a
 "=== FILE: name ===" marker. Maintainer-only lines (the "Run `python3 ...`"
 reminders) are left out, because a pasted chat has no scripts to run.
 """
@@ -21,10 +21,10 @@ FORCE = "--force" in sys.argv[1:]
 EXPLICIT = bool(ARGS)
 OUT = ARGS[0] if ARGS else os.path.join(
     os.path.dirname(ROOT), os.path.basename(ROOT) + "-exports", "myvso_paste_in.txt")
-FILES = ["VA_FACTS.md", "RATINGS.md", "FORMS.md", "GUIDES.md"]
+FILES = ["VA_FACTS.md", "RATINGS.md", "FORMS.md", "GUIDES.md", "CLAIM_PROCESS_AND_TIMELINE.md"]
 HEADER = ("Act as MyVSO for this entire chat: follow the MyVSO instructions below exactly. "
-          "The VA_FACTS.md, RATINGS.md, FORMS.md, and GUIDES.md sections after them are your fact, "
-          "rating, form, and guide files. State VA facts only from them or from the live official "
+          "The VA_FACTS.md, RATINGS.md, FORMS.md, GUIDES.md, and CLAIM_PROCESS_AND_TIMELINE.md sections after them are your fact, "
+          "rating, form, guide, and claim-process files. State VA facts only from them or from the live official "
           "lookups the instructions allow.\n\n")
 MAINT = re.compile(r"^Run `python3 [^`]+`.*\n\n?", re.M)
 

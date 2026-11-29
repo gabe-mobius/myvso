@@ -39,7 +39,7 @@ Fails (non-zero exit) and lists problems if:
     GL3, "caused by" in GUIDES.md, the story asked twice (QO3), QO4 without the
     forms step, "more back pay", "last four digits are enough", "take anything
     from anyone else", or a "50 percent" gloss on the doctor sheet;
-  * a SETUP file does not load all five .md files, or the paste-in builder
+  * a SETUP file does not load all six .md files, or the paste-in builder
     calls them the "only" source;
   * an 'added after ...' marker returns, E1's own-words or meaning safeguard is missing,
     or any quoted question (straight or curly) or "ask" sentence anywhere in the
@@ -145,6 +145,10 @@ def main():
     if re.search(r"anything true", text, re.I):
         problems.append("'anything true' found; it implies the veteran lied (use 'Anything you might have missed before?')")
     # GUIDES.md: reference detail moved out of the main file; must exist with its sections.
+    TIMELINE = os.path.join(os.path.dirname(os.path.abspath(PATH)), "CLAIM_PROCESS_AND_TIMELINE.md")
+    ttext = open(TIMELINE, encoding="utf-8").read() if os.path.exists(TIMELINE) else ""
+    if not os.path.exists(TIMELINE):
+        problems.append("CLAIM_PROCESS_AND_TIMELINE.md missing")
     if not os.path.exists(GUIDES):
         problems.append("GUIDES.md missing (question order, Part L questions, Part O display)")
         gtext = ""
@@ -254,7 +258,7 @@ def main():
     # Guards for review findings on e45565f, so these exact problems can't come back.
     root = os.path.dirname(os.path.abspath(PATH))
     unquote = lambda s: re.sub(r'["\u201c][^"\u201c\u201d]*["\u201d]', '""', s)
-    for name, body in [("", text), ("GUIDES.md ", gtext)]:
+    for name, body in [("", text), ("GUIDES.md ", gtext)] + ([("CLAIM_PROCESS_AND_TIMELINE.md ", ttext)] if ttext else []):
         for n, ln in enumerate(body.splitlines(), 1):
             if re.search(r"suicid", ln, re.I) and not re.search(r"X2|988", ln):
                 problems.append(f"{name}line {n}: mentions suicide without X2 or the crisis line (988)")
@@ -270,6 +274,8 @@ def main():
     for bad in [r"What is this claim about", r"caused by", r"QO3\. \"Tell me about your"]:
         if re.search(bad, gtext, re.I):
             problems.append(f"GUIDES.md: banned wording '{bad}'")
+    if ttext and re.search(r"caused by", ttext, re.I):
+        problems.append("CLAIM_PROCESS_AND_TIMELINE.md: banned wording 'caused by'")
     m = re.search(r"^QO4\..*$", gtext, re.M)
     if not m or "Part L" not in m.group(0):
         problems.append("GUIDES.md: QO4 must include the forms step (Part L)")
@@ -286,7 +292,7 @@ def main():
     for fname in sorted(os.listdir(root)):
         if fname.startswith("SETUP-") and fname.endswith(".md"):
             body = open(os.path.join(root, fname), encoding="utf-8").read()
-            for need in ["ASSISTANT_INSTRUCTIONS.md", "VA_FACTS.md", "RATINGS.md", "FORMS.md", "GUIDES.md"]:
+            for need in ["ASSISTANT_INSTRUCTIONS.md", "VA_FACTS.md", "RATINGS.md", "FORMS.md", "GUIDES.md", "CLAIM_PROCESS_AND_TIMELINE.md"]:
                 if need not in body:
                     problems.append(f"{fname}: does not load {need}")
     bp = os.path.join(root, "scripts", "build_paste_in.py")

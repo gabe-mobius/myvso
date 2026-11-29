@@ -3,16 +3,16 @@
 ## What you need
 
 - A ChatGPT account.
-- `ASSISTANT_INSTRUCTIONS.md`, `VA_FACTS.md`, `RATINGS.md`, `FORMS.md`, and `GUIDES.md` from this repo, or the single paste-in text file if you were given one.
+- `ASSISTANT_INSTRUCTIONS.md`, `VA_FACTS.md`, `RATINGS.md`, `FORMS.md`, `GUIDES.md`, and `CLAIM_PROCESS_AND_TIMELINE.md` from this repo, or the single paste-in text file if you were given one.
 
 ## Set it up
 
 1. In ChatGPT, create a new Project.
 2. Paste the full text of `ASSISTANT_INSTRUCTIONS.md` into the instructions box.
-3. Upload `VA_FACTS.md`, `RATINGS.md`, `FORMS.md`, and `GUIDES.md` as project files.
+3. Upload `VA_FACTS.md`, `RATINGS.md`, `FORMS.md`, `GUIDES.md`, and `CLAIM_PROCESS_AND_TIMELINE.md` as project files.
 4. Start a chat in that project and say "Start."
 
-No Project? Start a new chat, paste `ASSISTANT_INSTRUCTIONS.md`, then `VA_FACTS.md`, then `RATINGS.md`, then `FORMS.md`, then `GUIDES.md`, then say "Start."
+No Project? Start a new chat, paste `ASSISTANT_INSTRUCTIONS.md`, then `VA_FACTS.md`, then `RATINGS.md`, then `FORMS.md`, then `GUIDES.md`, then `CLAIM_PROCESS_AND_TIMELINE.md`, then say "Start."
 
 OpenAI says new custom GPTs cannot be created on personal ChatGPT plans (https://help.openai.com/en/articles/8554407-gpts, checked 2026-10-23), so these steps do not use one.
 

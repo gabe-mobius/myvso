@@ -5,7 +5,7 @@ You can run MyVSO with Muse (this app) or in a Claude Project. What you get depe
 ## Option 1: In this app (Muse)
 
 1. Say: **"Start MyVSO."**
-2. Muse downloads the working files once from the public repository (`ASSISTANT_INSTRUCTIONS.md`, `VA_FACTS.md`, `RATINGS.md`, `FORMS.md`, `GUIDES.md`, and the check scripts) and runs the source checks on them. Those files become your own copy, kept on your side. After this first download, Muse does not go back to the repository.
+2. Muse downloads the working files once from the public repository (`ASSISTANT_INSTRUCTIONS.md`, `VA_FACTS.md`, `RATINGS.md`, `FORMS.md`, `GUIDES.md`, `CLAIM_PROCESS_AND_TIMELINE.md`, and the check scripts) and runs the source checks on them. Those files become your own copy, kept on your side. After this first download, Muse does not go back to the repository.
 3. Answer the questions one at a time: your intent to file, the records you have, and what happened in your own words.
 4. You get your claim summary right away: your conditions in your own words, the facts gathered, which forms apply, the evidence you have and what's missing, and up to 3 next steps, each with its official source. It is updated as you go and given again at the end of each session.
 5. For reminders (for example before your intent-to-file year ends), ask for scheduled check-ins when you set up. Otherwise check in any time and ask **"What's next?"**
@@ -14,7 +14,7 @@ You can run MyVSO with Muse (this app) or in a Claude Project. What you get depe
 
 1. Create a new Project and name it MyVSO.
 2. Paste the full text of `ASSISTANT_INSTRUCTIONS.md` (from the repository) into the project's custom instructions.
-3. Download `VA_FACTS.md`, `RATINGS.md`, `FORMS.md`, and `GUIDES.md` from the repository and add them to the project's knowledge.
+3. Download `VA_FACTS.md`, `RATINGS.md`, `FORMS.md`, `GUIDES.md`, and `CLAIM_PROCESS_AND_TIMELINE.md` from the repository and add them to the project's knowledge.
 4. Start a chat in the project and say: **"Start MyVSO."**
 5. Where it can save files, it saves your claim summary in your folder (for example, my-claim-summary.txt) and reads it when you return. Otherwise, keep the summary it gives you and paste it back next time.
 

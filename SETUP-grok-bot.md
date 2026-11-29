@@ -3,19 +3,19 @@
 ## What you need
 
 - Grok Bot. It runs agents with their own cloud computer, so it can save files, run the checks, and keep a schedule (Tier A).
-- The MyVSO files from this repository: `ASSISTANT_INSTRUCTIONS.md`, `VA_FACTS.md`, `RATINGS.md`, `FORMS.md`, and `GUIDES.md`.
+- The MyVSO files from this repository: `ASSISTANT_INSTRUCTIONS.md`, `VA_FACTS.md`, `RATINGS.md`, `FORMS.md`, `GUIDES.md`, and `CLAIM_PROCESS_AND_TIMELINE.md`.
 
 ## Set it up
 
 Easiest way: import the ready-made [MyVSO Grok Bot template](https://x.ai/bot/WgrtZt_85lbuzoFBQWM_f). It loads the files and runs the setup questions for you. To set it up by hand instead:
 
 1. Create a new bot and attach the five MyVSO files above, or give it this repository's address.
-2. Start a conversation. Before it says hello, your bot downloads the files once from the public MyVSO repository onto its own computer: `ASSISTANT_INSTRUCTIONS.md`, `VA_FACTS.md`, `RATINGS.md`, `FORMS.md`, `GUIDES.md`, the check scripts, the README, and VERSION. It uses all five .md files; without RATINGS.md, FORMS.md, or GUIDES.md it cannot show VA's rating rules, the forms, or the advice checks. It runs the source checks before using them, and it never overwrites a facts file or claim summary it already has.
+2. Start a conversation. Before it says hello, your bot downloads the files once from the public MyVSO repository onto its own computer: `ASSISTANT_INSTRUCTIONS.md`, `VA_FACTS.md`, `RATINGS.md`, `FORMS.md`, `GUIDES.md`, `CLAIM_PROCESS_AND_TIMELINE.md`, the check scripts, the README, and VERSION. It uses all six .md files; without RATINGS.md, FORMS.md, GUIDES.md, or CLAIM_PROCESS_AND_TIMELINE.md it cannot show VA's rating rules, the forms, the advice checks, or the claim process. It runs the source checks before using them, and it never overwrites a facts file or claim summary it already has.
 3. Answer the questions one at a time: your intent to file, the records you have, and what happened in your own words.
 4. You get your claim summary right away: your conditions in your own words, the facts gathered, which forms apply, the evidence you have and what's missing, and up to 3 next steps, each with its official source. Your bot updates it as you go and gives it again at the end of each session.
 5. If you want, your bot can remind you before your intent-to-file year ends. It sets this up only if you say yes.
 
-Prefer to do it by hand? Start a conversation, attach `ASSISTANT_INSTRUCTIONS.md`, `VA_FACTS.md`, `RATINGS.md`, `FORMS.md`, and `GUIDES.md`, and say "Follow these instructions and use only the sourced rows for VA facts. Start."
+Prefer to do it by hand? Start a conversation, attach `ASSISTANT_INSTRUCTIONS.md`, `VA_FACTS.md`, `RATINGS.md`, `FORMS.md`, `GUIDES.md`, and `CLAIM_PROCESS_AND_TIMELINE.md`, and say "Follow these instructions and use only the sourced rows for VA facts. Start."
 
 ## Answering questions
 
